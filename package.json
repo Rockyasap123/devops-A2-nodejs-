@@ -1,0 +1,6 @@
+{
+  "name": "tiny-app",
+  "version": "1.0.0",
+  "main": "server.js",
+  "dependencies": { "mongodb": "^6.12.0" }
+}
